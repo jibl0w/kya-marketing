@@ -138,6 +138,7 @@ export default function Home() {
           section { padding: 74px 0; }
           .container { padding: 0 22px; }
           .nav-links { display: none !important; }
+          .nav-signin { margin-left: auto !important; }
         }
       `}</style>
 
@@ -147,7 +148,8 @@ export default function Home() {
           <span className="display" style={{ fontSize: "26px", fontWeight: 700, color: "#E8E0D0", letterSpacing: "-0.02em" }}>
             KY<span style={{ color: "var(--gold)" }}>A</span>
           </span>
-          <div className="nav-links" style={{ display: "flex", gap: "34px", alignItems: "center" }}>
+          <a href="https://kya.com.ng" className="btn-secondary nav-signin" style={{ order: 2, marginLeft: "28px", padding: "10px 22px" }}>Sign in</a>
+          <div className="nav-links" style={{ display: "flex", gap: "34px", alignItems: "center", marginLeft: "auto" }}>
             <a href="#about" className="nav-link">About</a>
             <a href="#how-it-works" className="nav-link">How It Works</a>
             <a href="#sectors" className="nav-link">Sectors</a>
@@ -169,7 +171,7 @@ export default function Home() {
             KYA connects Nigerian businesses with verified Asian suppliers — and keeps every trade structured, documented, and fully traceable {LOGISTICS_ON ? "from first enquiry to delivered goods." : "from first enquiry to goods ready for collection."}
           </p>
           <div style={{ display: "flex", gap: "14px", flexWrap: "wrap", marginBottom: "64px" }}>
-            <a href="#contact" className="btn-primary">Start Sourcing</a>
+            <a href="https://kya.com.ng" className="btn-primary">Start Sourcing</a>
             <a href="#how-it-works" className="btn-secondary">How It Works</a>
           </div>
 
@@ -461,6 +463,7 @@ export default function Home() {
                   { label: "How It Works", href: "#how-it-works" },
                   { label: "Supplier Sectors", href: "#sectors" },
                   { label: "For Businesses", href: "#who-we-serve" },
+                  { label: "Sign in to KYA", href: "https://kya.com.ng" },
                 ].map(link => (
                   <a key={link.label} href={link.href} className="nav-link">{link.label}</a>
                 ))}
