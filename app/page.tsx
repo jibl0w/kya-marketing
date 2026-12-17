@@ -149,6 +149,7 @@ export default function Home() {
             KY<span style={{ color: "var(--gold)" }}>A</span>
           </span>
           <a href="https://kya.com.ng" className="btn-secondary nav-signin" style={{ order: 2, marginLeft: "28px", padding: "10px 22px" }}>Sign in</a>
+          <a href="https://kya.com.ng/sign-up" className="btn-primary nav-signup" style={{ order: 3, marginLeft: "12px", padding: "10px 22px" }}>Sign up</a>
           <div className="nav-links" style={{ display: "flex", gap: "34px", alignItems: "center", marginLeft: "auto" }}>
             <a href="#about" className="nav-link">About</a>
             <a href="#how-it-works" className="nav-link">How It Works</a>
