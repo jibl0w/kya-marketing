@@ -425,6 +425,13 @@ export default function Home() {
                 <p style={{ fontSize: "11px", color: "var(--text-muted)", marginBottom: "6px", letterSpacing: "0.08em", textTransform: "uppercase" }}>Direct Email</p>
                 <p style={{ fontSize: "16px", color: "var(--text-primary)", fontWeight: 500 }}>info@kya.com.ng</p>
                 <p style={{ fontSize: "12px", color: "var(--text-muted)", marginTop: "4px" }}>We respond within 2 business days</p>
+                <p style={{ fontSize: "11px", color: "var(--text-muted)", margin: "22px 0 6px", letterSpacing: "0.08em", textTransform: "uppercase" }}>Support Phone</p>
+                <p style={{ fontSize: "16px", color: "var(--text-primary)", fontWeight: 500 }}><a href="tel:+2342017003065" style={{ color: "inherit", textDecoration: "none" }}>+234 201 700 3065</a></p>
+                <p style={{ fontSize: "12px", color: "var(--text-muted)", marginTop: "4px" }}>Monday to Friday, 08:00 to 17:00 (Nigeria time)</p>
+                {(process.env.NEXT_PUBLIC_WHATSAPP_NUMBER || "").replace(/\D/g, "") ? (<>
+                <p style={{ fontSize: "11px", color: "var(--text-muted)", margin: "22px 0 6px", letterSpacing: "0.08em", textTransform: "uppercase" }}>WhatsApp</p>
+                <p style={{ fontSize: "16px", color: "var(--text-primary)", fontWeight: 500 }}><a href={"https://wa.me/" + (process.env.NEXT_PUBLIC_WHATSAPP_NUMBER || "").replace(/\D/g, "") + "?text=" + encodeURIComponent("Hello KYA, I would like to know more.")} target="_blank" rel="noopener noreferrer" style={{ color: "inherit", textDecoration: "none" }}>Chat with us on WhatsApp</a></p>
+                </>) : null}
               </div>
             </div>
 
@@ -488,6 +495,9 @@ export default function Home() {
               <p style={{ fontSize: "11px", fontWeight: 600, letterSpacing: "0.1em", textTransform: "uppercase", color: "var(--text-muted)", marginBottom: "20px" }}>Contact</p>
               <div style={{ display: "flex", flexDirection: "column", gap: "8px" }}>
                 <p style={{ fontSize: "13px", color: "var(--text-secondary)" }}>info@kya.com.ng</p>
+                <p style={{ fontSize: "13px", color: "var(--text-secondary)" }}><a href="tel:+2342017003065" style={{ color: "inherit", textDecoration: "none" }}>+234 201 700 3065</a></p>
+                <p style={{ fontSize: "12px", color: "var(--text-muted)" }}>Mon to Fri, 08:00 to 17:00 (Nigeria time)</p>
+                {(process.env.NEXT_PUBLIC_WHATSAPP_NUMBER || "").replace(/\D/g, "") ? (<p style={{ fontSize: "13px", color: "var(--text-secondary)" }}><a href={"https://wa.me/" + (process.env.NEXT_PUBLIC_WHATSAPP_NUMBER || "").replace(/\D/g, "") + "?text=" + encodeURIComponent("Hello KYA, I would like to know more.")} target="_blank" rel="noopener noreferrer" style={{ color: "inherit", textDecoration: "none" }}>Chat with us on WhatsApp</a></p>) : null}
                 <p style={{ fontSize: "13px", color: "var(--text-secondary)" }}>Ibadan, Nigeria</p>
               </div>
             </div>
